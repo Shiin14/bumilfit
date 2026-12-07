@@ -9,7 +9,7 @@
 
 ## Live Demo & Tautan Karya
 
-- **URL Web Hosting:** [Sesuaikan dengan link demo yang sudah di-hosting]
+- **URL Web Hosting:** https://bumilfit.vercel.app/
 - **Repository GitHub:** https://github.com/BrezaMedico/bumilfit
 ---
 
